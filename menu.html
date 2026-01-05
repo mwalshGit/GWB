@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Good Weather Bar Menu</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4d125", // Sunny Yellow
+                        "primary-dark": "#dcb910",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221f10",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#2a2718",
+                        "secondary-light": "#f5f4f0",
+                        "secondary-dark": "#353225",
+                        "text-main": "#181711",
+                        "text-muted": "#8a8360",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for horizontal scroll areas */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-text-main dark:text-gray-100 transition-colors duration-200">
+<div class="relative flex min-h-screen w-full flex-col pb-24 overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="flex items-center justify-between p-4 pb-2 bg-background-light dark:bg-background-dark sticky top-0 z-20">
+<div class="flex items-center gap-2">
+<div class="bg-primary rounded-full p-2 flex items-center justify-center text-text-main shadow-sm">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+</div>
+</div>
+<h1 class="text-xl font-extrabold leading-tight tracking-tight text-center flex-1 text-text-main dark:text-white">
+                The Good Weather
+            </h1>
+<div class="w-10 h-10 flex items-center justify-center rounded-full bg-surface-light dark:bg-surface-dark shadow-sm">
+<span class="material-symbols-outlined text-text-main dark:text-white">person</span>
+</div>
+</header>
+<!-- Search Bar -->
+<div class="px-4 py-2 sticky top-[68px] z-20 bg-background-light dark:bg-background-dark transition-all">
+<label class="flex flex-col h-12 w-full">
+<div class="flex w-full flex-1 items-center rounded-xl bg-surface-light dark:bg-surface-dark shadow-sm ring-1 ring-black/5 dark:ring-white/10 overflow-hidden">
+<div class="text-text-muted dark:text-gray-400 flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full bg-transparent border-none text-text-main dark:text-white placeholder:text-text-muted dark:placeholder:text-gray-500 px-3 py-2 focus:ring-0 text-base font-medium" placeholder="Search drinks, burgers..." value=""/>
+<div class="pr-4 text-primary cursor-pointer">
+<span class="material-symbols-outlined">tune</span>
+</div>
+</div>
+</label>
+</div>
+<!-- Sticky Categories -->
+<div class="sticky top-[124px] z-10 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm pt-2 pb-4">
+<div class="flex gap-3 px-4 overflow-x-auto no-scrollbar snap-x">
+<button class="flex h-10 shrink-0 snap-start items-center justify-center gap-x-2 rounded-full bg-primary px-5 shadow-sm transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px] text-text-main">local_bar</span>
+<p class="text-text-main text-sm font-bold">Cocktails</p>
+</button>
+<button class="flex h-10 shrink-0 snap-start items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark px-5 shadow-sm ring-1 ring-black/5 dark:ring-white/10 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px] text-text-muted">sports_bar</span>
+<p class="text-text-main dark:text-gray-200 text-sm font-medium">Tap Beer</p>
+</button>
+<button class="flex h-10 shrink-0 snap-start items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark px-5 shadow-sm ring-1 ring-black/5 dark:ring-white/10 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px] text-text-muted">lunch_dining</span>
+<p class="text-text-main dark:text-gray-200 text-sm font-medium">Burgers</p>
+</button>
+<button class="flex h-10 shrink-0 snap-start items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark px-5 shadow-sm ring-1 ring-black/5 dark:ring-white/10 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px] text-text-muted">tapas</span>
+<p class="text-text-main dark:text-gray-200 text-sm font-medium">Sides</p>
+</button>
+<button class="flex h-10 shrink-0 snap-start items-center justify-center gap-x-2 rounded-full bg-surface-light dark:bg-surface-dark px-5 shadow-sm ring-1 ring-black/5 dark:ring-white/10 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-[20px] text-text-muted">water_drop</span>
+<p class="text-text-main dark:text-gray-200 text-sm font-medium">Soft Drinks</p>
+</button>
+</div>
+</div>
+<div class="px-4 space-y-8">
+<!-- Hero Promo Card -->
+<div class="relative w-full rounded-2xl overflow-hidden bg-primary shadow-md group mt-2">
+<div class="absolute right-0 bottom-0 top-0 w-1/2 bg-cover bg-center mix-blend-multiply opacity-30 pointer-events-none" data-alt="Orange textured abstract pattern resembling an aperol spritz drink" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDt1jaTqveft_2emckkpgage9o1ysEtQwp6f3-5LI-1aSbFYpYgv3cP-Dl5NW1tlpONhWNwqArUBvcKTL_wWPItwyhLPbil1qs6yi3kYM0xYx0jvNBl50Z7k6jKkJXn67JskRdS-CfZhaeh6XgwRNTmRIrczUQQNX9dNNxYMbz1C-QMQ2OBj4WD_sT8NCjH1dL-13H80wwGFjLF0dbzLrid80pOQOi-IrNeeTgt5wTUSF18UvoNgF2uTdcXrgJY0uPDRRg02uom09M');">
+</div>
+<div class="relative z-10 p-6 flex flex-col items-start justify-center min-h-[160px]">
+<div class="inline-flex items-center gap-1 bg-black/10 rounded-lg px-2 py-1 mb-2 backdrop-blur-sm">
+<span class="material-symbols-outlined text-sm text-text-main">timer</span>
+<span class="text-xs font-bold uppercase tracking-wide text-text-main">Happy Hour • Ends 6pm</span>
+</div>
+<h2 class="text-3xl font-black leading-none text-text-main mb-1">Aperol Spritz</h2>
+<p class="text-text-main font-bold text-lg mb-4 opacity-80">Sunny Special</p>
+<div class="flex items-center gap-3">
+<span class="text-3xl font-bold text-text-main">$10</span>
+<button class="bg-text-main text-primary px-4 py-2 rounded-lg font-bold text-sm hover:bg-black transition-colors flex items-center gap-1">
+                            Add to Order <span class="material-symbols-outlined text-sm">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section: Cocktails -->
+<div>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-2xl font-bold text-text-main dark:text-white tracking-tight">Summer Cocktails</h2>
+<span class="text-primary text-sm font-bold cursor-pointer">See all</span>
+</div>
+<div class="space-y-4">
+<!-- Item 1 -->
+<div class="flex bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm border border-transparent dark:border-white/5 items-center gap-4">
+<div class="w-20 h-20 shrink-0 rounded-lg bg-cover bg-center" data-alt="Bright orange cocktail in a glass with ice and garnish" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB40-nGgd1uWwxHhSYASl3OUmiEcmO8e08RAODdJgVNJCpyoldq4wG4fuYMtyd57hqvgzpMJ5iKpNH3KlI-oe5ZmfmJP_DGlOOyH487yHWTsp_HRC0F_rf1sF7QQj01Bdnt6irBKakHgkgLLRdohnhO5qp1J4hzgpNbgSNbx3xdNpgZR4HRKnqXU9aIWymcMISpm4UqXvNE2KyoUS4wZuU6ALVgPt-vjciCOPG7JcKlDINZtRRYO64knqozR8pPNRgf2vrIQvxhYEU');">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-base font-bold text-text-main dark:text-white truncate">The Patio Lager</h3>
+<p class="text-xs text-text-muted dark:text-gray-400 line-clamp-2 mt-1">Crisp, clean, and locally brewed. The perfect thirst quencher.</p>
+<div class="flex items-center justify-between mt-2">
+<span class="font-bold text-text-main dark:text-primary">$7.00</span>
+</div>
+</div>
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-primary/20 hover:bg-primary text-text-main transition-colors">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+<!-- Item 2 -->
+<div class="flex bg-surface-light dark:bg-surface-dark p-3 rounded-xl shadow-sm border border-transparent dark:border-white/5 items-center gap-4">
+<div class="w-20 h-20 shrink-0 rounded-lg bg-cover bg-center" data-alt="Pink cocktail drink with lime garnish in sunlight" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA9udLmT8yW59totxxz8GSkSIS8iwtP_hnbNTdrSDNt36Jyv2chXaqFBjTYW8ltCBGlsK9UsIEpQ88LFpneTRdZqdwedtqUzeGA5EswsldKL0w75Lp-n2zgunG_YBBomFcoGKQVg4wAjiavc3DsiDmbXAWfD2jQ9WBt_ATzh3PtGHtIG1JaioDiu7tjGvCxtSDu9KsYMMM32tdLdn1kYnSThp8GcR0puo6V3G4XkQV3DgOyzCI_IlreheQNfGQG0TwRo2zSqybQmco');">
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-base font-bold text-text-main dark:text-white truncate">Pink Paloma</h3>
+<p class="text-xs text-text-muted dark:text-gray-400 line-clamp-2 mt-1">Tequila, grapefruit soda, fresh lime juice and a salt rim.</p>
+<div class="flex items-center justify-between mt-2">
+<span class="font-bold text-text-main dark:text-primary">$12.00</span>
+</div>
+</div>
+<button class="w-8 h-8 flex items-center justify-center rounded-full bg-primary/20 hover:bg-primary text-text-main transition-colors">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section: Food -->
+<div>
+<div class="flex items-center justify-between mb-4 pt-2">
+<h2 class="text-2xl font-bold text-text-main dark:text-white tracking-tight">Burgers &amp; Bites</h2>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<!-- Food Card 1 -->
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm overflow-hidden border border-transparent dark:border-white/5 flex flex-col">
+<div class="h-32 w-full bg-cover bg-center" data-alt="Juicy double cheeseburger with lettuce and tomato" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvyRP3vZVgiNcNXGU7vrhtJzLDubiJPv7f2WWtosrYQLEO_DX4oPrVPe8IcI2bwynp1bQV-guYf5-C-0YtQ1TY1aWnWha0nN3zYX1bDR0p-sguBB8Cf_ipBzAbRRPuG5pkNqSDZwjhAJpD7PTfB4oZwLgpvnZgTYl1IUeE5Y6R-pQBOs8aBSGy4jR3UVB0gWPJ9vDfevFjFKDJXdU4Ei-f8w5xE_K90ok7fDHvZA-Qte_SowjCzysi4n-QpAkCGWUa20D1oWQxRLk');">
+</div>
+<div class="p-3 flex flex-col flex-1">
+<h3 class="font-bold text-text-main dark:text-white leading-tight">Sunset Smash</h3>
+<p class="text-xs text-text-muted dark:text-gray-400 mt-1 mb-2 line-clamp-2">Double patty, american cheese, house sauce.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-bold text-sm dark:text-primary">$14.00</span>
+<button class="w-7 h-7 flex items-center justify-center rounded-full bg-secondary-light dark:bg-secondary-dark text-text-main hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Food Card 2 -->
+<div class="bg-surface-light dark:bg-surface-dark rounded-xl shadow-sm overflow-hidden border border-transparent dark:border-white/5 flex flex-col">
+<div class="h-32 w-full bg-cover bg-center" data-alt="Basket of golden crispy french fries" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA_g-Yj1biqK-dsI80hQWtRL3WUOklHVz5umN5YllaSW_bjLvaGEOQvhHio-AiTR_E-ARXozwb-vTnhIpw4LI-gvBq-ZURNoKgedmjX_DIcOGCLTYPISerETIZdfi78iPJlMSg6lPKZ24zbwnmn-Z6M1XzXu1XSH7eyH09k3hwq0AobhLaytBCYWxlobEQBnaTyORYtEz1vXGVQj4Tmj0A_c7MB-4SkXBkTSyM4hBisDe6bQQGPvrbW4xSmmSzdoSaJphHSaae8hg8');">
+</div>
+<div class="p-3 flex flex-col flex-1">
+<h3 class="font-bold text-text-main dark:text-white leading-tight">Chips &amp; Guac</h3>
+<p class="text-xs text-text-muted dark:text-gray-400 mt-1 mb-2 line-clamp-2">House-made tortilla chips with spicy guacamole.</p>
+<div class="mt-auto flex items-center justify-between">
+<span class="font-bold text-sm dark:text-primary">$9.00</span>
+<button class="w-7 h-7 flex items-center justify-center rounded-full bg-secondary-light dark:bg-secondary-dark text-text-main hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Section: Sides (Horizontal Scroll) -->
+<div class="pb-6">
+<h2 class="text-xl font-bold text-text-main dark:text-white tracking-tight mb-4">Quick Sides</h2>
+<div class="flex gap-4 overflow-x-auto no-scrollbar pb-2">
+<div class="shrink-0 flex items-center gap-3 p-2 pr-4 bg-surface-light dark:bg-surface-dark rounded-full shadow-sm border border-transparent dark:border-white/5">
+<div class="w-10 h-10 rounded-full bg-cover bg-center" data-alt="Small bowl of mixed olives" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvLVcxRullsCxStlEN_eYQfjuq-bu-wUAcHdc9jWgaxEumIzBGB861HcU7SZE4bp6TzaGcFpdtl9ftPnKbdDMOjSEC8i1V4EHIlaM1QbCCE7Nj2e8f6yX2vVN3EoBiAjPuK_o3xTk9IFR2pfUnqMtsO3_T9wYLTTxt1ROkbXDpVWEo9HXIGJWeJwVla8CWaXu7aLK7H1-U7IBcXmjssGxzB7sB6f-FKwFVl5qzSZ5Bv-Njt0F3783uC9OQ9Hit7OTHiI-XCfgPBXk');">
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-sm dark:text-white">Marinated Olives</span>
+<span class="text-xs text-text-muted dark:text-primary">$5.00</span>
+</div>
+<button class="ml-2 text-primary">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+</div>
+<div class="shrink-0 flex items-center gap-3 p-2 pr-4 bg-surface-light dark:bg-surface-dark rounded-full shadow-sm border border-transparent dark:border-white/5">
+<div class="w-10 h-10 rounded-full bg-cover bg-center" data-alt="Small plate of salted pretzels" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAMjYwSa2SOT2xMQrHfp1mVStbBdN0VZe_e4zN05oQOSkK8j51RyTdMTRL9EmOf81MmuHhH4ymI9jjAnoLaQzhZGjdEvaVd2M5jlIchkZEW4Wfp5oWrtKggDC5EuZtLaSPRXZJby-N4jqUlctDMgmfu5ZvbHFoW6pgJn1k98dPPBto8Ww9grLwL1I6afNqOWqpLWcA4Jajo4u7EaPbaQaYUIhd8QJ8Lc-ho7sg3atZrpWT9yzv8b0BlxRviEuchasZERZUwdPw-2Aw');">
+</div>
+<div class="flex flex-col">
+<span class="font-bold text-sm dark:text-white">Warm Pretzels</span>
+<span class="text-xs text-text-muted dark:text-primary">$6.50</span>
+</div>
+<button class="ml-2 text-primary">
+<span class="material-symbols-outlined">add_circle</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- FAB: Cart -->
+<div class="fixed bottom-6 right-6 z-50">
+<button class="group relative bg-primary hover:bg-primary-dark text-text-main rounded-2xl p-4 shadow-[0_8px_30px_rgb(0,0,0,0.12)] flex items-center justify-center transition-all duration-300 active:scale-95 border-2 border-white dark:border-[#221f10]">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+<span class="absolute -top-2 -right-2 bg-text-main text-white text-[10px] font-bold w-6 h-6 flex items-center justify-center rounded-full border-2 border-white dark:border-[#221f10] group-hover:scale-110 transition-transform">3</span>
+<span class="sr-only">View Cart</span>
+</button>
+</div>
+</div>
+
+
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur border-t border-black/5 dark:border-white/5">
+  <div class="max-w-md mx-auto grid grid-cols-5 text-center text-xs font-medium">
+    <a href="index.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">home</span>
+      Home
+    </a>
+    <a href="menu.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">restaurant_menu</span>
+      Menu
+    </a>
+    <a href="events.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">event</span>
+      Events
+    </a>
+    <a href="gallery.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">photo_library</span>
+      Gallery
+    </a>
+    <a href="about.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">info</span>
+      About
+    </a>
+  </div>
+</nav>
+
+</body></html>

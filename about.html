@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - The Good Weather Bar</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4d125",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221f10",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Custom scrollbar hiding for cleaner mobile look if needed */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181711] dark:text-gray-100 antialiased selection:bg-primary selection:text-black">
+<div class="relative flex min-h-screen flex-col overflow-x-hidden pb-24">
+<!-- Top App Bar -->
+<div class="sticky top-0 z-50 flex items-center bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md p-4 pb-2 justify-between border-b border-black/5 dark:border-white/5">
+<a href="index.html" class="flex size-10 shrink-0 items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors group">
+
+<span class="material-symbols-outlined text-[#181711] dark:text-white" style="font-size: 24px;">arrow_back</span>
+
+</a>
+<h2 class="text-[#181711] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center pr-10">About Us</h2>
+</div>
+<!-- Hero Image -->
+<div class="w-full px-4 pt-4 pb-2">
+<div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden rounded-xl min-h-64 shadow-sm relative group" data-alt="Sunny outdoor patio bar with happy people holding drinks and smiling" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCKVk6ehFRgnGejXLsjjU8uvvd_Y6IDwHuz78TSUrQD5IMefBf6n5mAgJhBPZV4DW0ij8clJpBjpkIIgVlEu6u5Pnh8ildYuCDbuSKVGnDA_fglc5MieRfw0aRdl6hF1t2n701shp6KbTnAdzEnHVeGV06eg_9C7m-I9XHOzb_ur_dWq9LNVzHlTW-kPYsSkD5WgTty3MvC-twnZ34q4MxndQOOl6HTO9l1wame0OybuUAlisRPoTh5ji0XzTaVCOzop-IXqMYX10Q");'>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<div class="relative z-10 p-5">
+<span class="inline-block px-3 py-1 bg-primary text-[#221f10] text-xs font-bold uppercase tracking-wider rounded-full mb-2 shadow-sm">Established 2021</span>
+<h2 class="text-white text-2xl font-bold leading-tight">Good vibes only.</h2>
+</div>
+</div>
+</div>
+<!-- Headline & Story -->
+<div class="flex flex-col px-4 pt-4 pb-2">
+<h1 class="text-[#181711] dark:text-white tracking-tight text-[32px] font-extrabold leading-[1.1] text-left pb-4">
+                Bringing the <span class="relative inline-block px-1">sunshine<span class="absolute inset-0 bg-primary/40 -rotate-1 rounded-lg -z-10"></span></span> to the neighborhood.
+            </h1>
+<p class="text-[#181711]/80 dark:text-gray-300 text-base font-normal leading-relaxed pb-4">
+                We started The Good Weather Bar with a simple idea: drinks just taste better outside. Whether you're here for a local brew, a sunny spot for your pup, or a place to let the kids run around, we've created a backyard for everyone.
+            </p>
+<p class="text-[#181711]/80 dark:text-gray-300 text-base font-normal leading-relaxed">
+                No dress codes, no reservations needed—just good friends and good weather (even if we have to fake it with heaters sometimes).
+            </p>
+</div>
+<!-- Vibe Grid -->
+<div class="px-4 py-6">
+<h3 class="text-sm font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-4">The Vibe</h3>
+<div class="grid grid-cols-2 gap-3">
+<!-- Feature 1 -->
+<div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white dark:bg-white/5 border border-gray-100 dark:border-white/5 shadow-sm">
+<div class="bg-primary/20 p-3 rounded-full mb-3 flex items-center justify-center text-yellow-700 dark:text-primary">
+<span class="material-symbols-outlined filled">wb_sunny</span>
+</div>
+<span class="font-bold text-sm text-center dark:text-white">Always Sunny</span>
+</div>
+<!-- Feature 2 -->
+<div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white dark:bg-white/5 border border-gray-100 dark:border-white/5 shadow-sm">
+<div class="bg-primary/20 p-3 rounded-full mb-3 flex items-center justify-center text-yellow-700 dark:text-primary">
+<span class="material-symbols-outlined filled">pets</span>
+</div>
+<span class="font-bold text-sm text-center dark:text-white">Paws Welcome</span>
+</div>
+<!-- Feature 3 -->
+<div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white dark:bg-white/5 border border-gray-100 dark:border-white/5 shadow-sm">
+<div class="bg-primary/20 p-3 rounded-full mb-3 flex items-center justify-center text-yellow-700 dark:text-primary">
+<span class="material-symbols-outlined filled">family_restroom</span>
+</div>
+<span class="font-bold text-sm text-center dark:text-white">Family Friendly</span>
+</div>
+<!-- Feature 4 -->
+<div class="flex flex-col items-center justify-center p-4 rounded-xl bg-white dark:bg-white/5 border border-gray-100 dark:border-white/5 shadow-sm">
+<div class="bg-primary/20 p-3 rounded-full mb-3 flex items-center justify-center text-yellow-700 dark:text-primary">
+<span class="material-symbols-outlined filled">local_pizza</span>
+</div>
+<span class="font-bold text-sm text-center dark:text-white">Local Eats</span>
+</div>
+</div>
+</div>
+<!-- Founders Section -->
+<div class="px-4 py-2">
+<div class="bg-[#f2f2ed] dark:bg-white/5 rounded-2xl p-5 flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="size-16 rounded-full bg-gray-200 overflow-hidden shrink-0 border-2 border-primary">
+<div class="w-full h-full bg-center bg-cover" data-alt="Portrait of the two founders smiling outdoors" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBGDrnKeqC50gb0BVXwq1ywG2L7Byal3F5_uE9c7Xcmzaf2HhE-sJTqDKgmAEYA6u50l7pFlbtqjfsxUSEkMaPhQNFWYtYHIGBFQGLxhhwVXxVXZqaZXif7KrvBYkYH5DBDLkRHeHE1qRQ54M3bUP_kEk4iGbdSaOhRPSH_fK7aYCC6bemZBuuFff7TAkrXkAB73VRB0SZkNdWMwPkPQVBCYwglH6cTWBBcuW_tATfcwKFXhX7K86BMgagQb5LKW06fBWxXNdu5_wc");'>
+</div>
+</div>
+<div class="flex flex-col">
+<h3 class="text-lg font-bold dark:text-white">Meet Alex &amp; Sam</h3>
+<p class="text-sm text-gray-600 dark:text-gray-400">Founders &amp; Chief Tasting Officers</p>
+</div>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute -top-2 -left-1 text-primary/30 text-4xl select-none" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<p class="relative z-10 text-sm italic leading-relaxed pl-6 text-[#181711] dark:text-gray-200">
+                        We built this place because we wanted somewhere our dogs could run around while we enjoyed a genuinely good craft beer. Come say hi, we're almost always behind the bar!
+                    </p>
+</div>
+</div>
+</div>
+<!-- Location & Map -->
+<div class="px-4 py-6">
+<h3 class="text-sm font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-4">Find Us</h3>
+<div class="rounded-xl overflow-hidden bg-white dark:bg-white/5 border border-gray-100 dark:border-white/5 shadow-sm">
+<!-- Map Image -->
+<div class="w-full aspect-[2/1] bg-gray-200 relative">
+<div class="w-full h-full bg-center bg-cover bg-no-repeat" data-alt="Map showing location of The Good Weather Bar in the city" data-location="Austin, Texas" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBSljfBCiXZiTSizuhTrgiW4r_GkLkS1To7qK_stOJl3ghkMTejcmehAuhqdnIE1tdqoJelxNFVhkRTX3KYh78tqnI8S66FQkskt8IFkLZeyTSuXJlcDI_QmoJ9e0L1zt50FZmKqHUtpDEzmthRy28rMwChlx9Vg86GO5pzGafaJhsYMmrT-evjEuYRwGSHf5INUjmEWZudvSTIP84NBuHEz1nPqqIksTj9SMWMl3DF58NYQIMWKewBt_GNQytu_5Kexq0Xcnp3sJU");'>
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-primary text-[#221f10] p-2 rounded-full shadow-lg animate-bounce">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+</div>
+<div class="p-5 flex flex-col gap-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-gray-400 mt-0.5">storefront</span>
+<div>
+<p class="font-bold text-[#181711] dark:text-white">1204 Sunshine Blvd</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">Austin, TX 78704</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-gray-400 mt-0.5">schedule</span>
+<div>
+<p class="font-bold text-[#181711] dark:text-white">Open Daily</p>
+<p class="text-sm text-gray-500 dark:text-gray-400">11:00 AM — 10:00 PM</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Space for sticky footer -->
+<div class="h-6"></div>
+</div>
+<!-- Sticky CTA Footer -->
+<div class="fixed bottom-0 left-0 w-full z-40 p-4 bg-gradient-to-t from-background-light via-background-light to-transparent dark:from-background-dark dark:via-background-dark pt-12">
+<button class="w-full bg-primary hover:bg-yellow-400 active:scale-[0.98] transition-all text-[#221f10] font-bold text-lg py-3.5 px-6 rounded-xl shadow-lg shadow-yellow-400/20 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">restaurant_menu</span>
+            View Menu
+        </button>
+</div>
+
+
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur border-t border-black/5 dark:border-white/5">
+  <div class="max-w-md mx-auto grid grid-cols-5 text-center text-xs font-medium">
+    <a href="index.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">home</span>
+      Home
+    </a>
+    <a href="menu.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">restaurant_menu</span>
+      Menu
+    </a>
+    <a href="events.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">event</span>
+      Events
+    </a>
+    <a href="gallery.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">photo_library</span>
+      Gallery
+    </a>
+    <a href="about.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">info</span>
+      About
+    </a>
+  </div>
+</nav>
+
+</body></html>

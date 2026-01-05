@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Good Weather Bar - Events</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4d125",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221f10",
+                        "surface-light": "#ffffff",
+                        "surface-dark": "#2c291b",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for Chrome, Safari and Opera */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        /* Hide scrollbar for IE, Edge and Firefox */
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-[#181711] dark:text-gray-100 overflow-x-hidden antialiased">
+<div class="relative flex flex-col h-screen w-full max-w-md mx-auto bg-background-light dark:bg-background-dark shadow-2xl overflow-hidden">
+<!-- Header Section -->
+<header class="flex-none bg-surface-light dark:bg-surface-dark/50 backdrop-blur-md sticky top-0 z-20 border-b border-gray-200/50 dark:border-gray-800/50">
+<!-- Top Bar -->
+<div class="flex items-center justify-between px-5 pt-12 pb-4">
+<div>
+<h1 class="text-2xl font-extrabold tracking-tight text-[#181711] dark:text-white leading-tight">Good Weather<br/>Gatherings</h1>
+</div>
+<button class="flex items-center justify-center w-10 h-10 rounded-full bg-background-light dark:bg-gray-800 hover:bg-gray-100 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined text-[#181711] dark:text-white" style="font-size: 24px;">tune</span>
+</button>
+</div>
+<!-- Filter Chips -->
+<div class="flex gap-3 px-5 pb-4 overflow-x-auto no-scrollbar mask-gradient-right">
+<button class="flex h-9 shrink-0 items-center justify-center px-5 rounded-full bg-primary text-[#181711] text-sm font-bold shadow-sm transition-transform active:scale-95">
+                    All Events
+                </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-5 rounded-full bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 text-[#181711] dark:text-gray-200 text-sm font-medium transition-colors hover:bg-gray-50 dark:hover:bg-gray-700">
+                    Live Music
+                </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-5 rounded-full bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 text-[#181711] dark:text-gray-200 text-sm font-medium transition-colors hover:bg-gray-50 dark:hover:bg-gray-700">
+                    Happy Hour
+                </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-5 rounded-full bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 text-[#181711] dark:text-gray-200 text-sm font-medium transition-colors hover:bg-gray-50 dark:hover:bg-gray-700">
+                    Trivia
+                </button>
+<button class="flex h-9 shrink-0 items-center justify-center px-5 rounded-full bg-white dark:bg-gray-800 border border-gray-100 dark:border-gray-700 text-[#181711] dark:text-gray-200 text-sm font-medium transition-colors hover:bg-gray-50 dark:hover:bg-gray-700">
+                    Pop-ups
+                </button>
+</div>
+</header>
+<!-- Scrollable Content -->
+<main class="flex-1 overflow-y-auto no-scrollbar pb-24 px-5">
+<!-- Featured Event -->
+<section class="mt-6 mb-8">
+<div class="flex items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary" style="font-size: 20px;">local_fire_department</span>
+<h2 class="text-sm font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">Don't Miss Out</h2>
+</div>
+<div class="group relative flex flex-col rounded-2xl bg-white dark:bg-surface-dark shadow-[0_4px_20px_-4px_rgba(0,0,0,0.1)] overflow-hidden transition-all hover:shadow-lg">
+<!-- Image -->
+<div class="relative w-full aspect-[4/3] bg-gray-200 dark:bg-gray-800">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Outdoor band playing acoustic guitar at sunset with string lights" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCDXqDje9mXPn6Xyz2iCU96hjQGWT6U_bOU32xt7q-k6g3zt27cYQ_J6QgBizcM_ZbeqV7znCBX-icB8c2CGIXnHLzb7DyTwy_wWiXxb09r2BjqyAPj-ukFLMdSE-DfJG0zttU60-_S3uKuRGLeXXIPEtT3tbOuJqx4NHOXiqhOktC8KfODEJoyNatlcha-KdWPfy3Z0edXPQyOgosRShuTqdH3xJgs8ZTPDBU8C1hGnRvLKYY09C1x3QymiluDteLphXXLIp7FQqY");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90"></div>
+<!-- Top Badges -->
+<div class="absolute top-3 left-3 flex gap-2">
+<span class="px-3 py-1 rounded-full bg-white/90 dark:bg-black/60 backdrop-blur-sm text-xs font-bold text-[#181711] dark:text-white">
+                                Featured
+                             </span>
+</div>
+<!-- Floating Date Badge -->
+<div class="absolute top-3 right-3 flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-white/95 dark:bg-surface-dark/95 backdrop-blur shadow-sm">
+<span class="text-[10px] font-bold uppercase text-gray-500 tracking-wide">Jun</span>
+<span class="text-xl font-extrabold text-[#181711] dark:text-primary leading-none">21</span>
+</div>
+<!-- Content Overlay -->
+<div class="absolute bottom-0 left-0 w-full p-5 text-white">
+<h3 class="text-2xl font-bold leading-tight mb-1 shadow-black drop-shadow-md">Summer Solstice Party</h3>
+<div class="flex items-center gap-2 text-gray-200 text-sm font-medium mb-4">
+<span class="material-symbols-outlined" style="font-size: 18px;">schedule</span>
+                                4:00 PM - Late
+                            </div>
+</div>
+</div>
+<!-- Bottom Actions -->
+<div class="p-5 pt-4 flex flex-col gap-4">
+<p class="text-gray-600 dark:text-gray-300 text-sm leading-relaxed">
+                            Celebrate the longest day of the year with live music, sunset views, and $5 Margaritas all night long.
+                        </p>
+<div class="flex items-center gap-3">
+<button class="flex-1 h-11 flex items-center justify-center gap-2 rounded-xl bg-primary hover:bg-yellow-400 text-[#181711] text-base font-bold shadow-sm transition-colors active:scale-[0.98]">
+<span class="material-symbols-outlined" style="font-size: 20px;">confirmation_number</span>
+                                I'm Going
+                            </button>
+<button class="h-11 w-11 flex items-center justify-center rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-200 hover:bg-gray-200 dark:hover:bg-gray-700 transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">ios_share</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Upcoming List -->
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-lg font-bold text-[#181711] dark:text-white">Coming Up</h2>
+<button class="text-xs font-bold text-gray-500 hover:text-primary transition-colors">View Calendar</button>
+</div>
+<div class="flex flex-col gap-4">
+<!-- Event Item 1 -->
+<div class="flex gap-4 p-4 rounded-2xl bg-white dark:bg-surface-dark shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none dark:border dark:border-gray-800">
+<!-- Date Badge -->
+<div class="shrink-0 flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-primary/20 dark:bg-primary/10 text-primary">
+<span class="text-[10px] font-bold uppercase tracking-wide opacity-80">Jun</span>
+<span class="text-xl font-extrabold leading-none text-[#181711] dark:text-white">25</span>
+</div>
+<div class="flex flex-col flex-1 gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-[#181711] dark:text-white leading-tight">Trivia Night</h3>
+<button class="text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">notifications_none</span>
+</button>
+</div>
+<p class="text-xs font-medium text-primary">Wed • 7:00 PM</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 line-clamp-2 mt-1">
+                                Test your knowledge and win a bar tab! Teams of up to 6 people.
+                            </p>
+<!-- Avatars -->
+<div class="flex items-center gap-2 mt-3">
+<div class="flex -space-x-2">
+<div class="w-6 h-6 rounded-full border-2 border-white dark:border-surface-dark bg-gray-200 bg-cover bg-center" data-alt="User avatar 1" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA8LAW5ycbPNxDQsAJc0VlyhS2Hhpw_fassorSJ-JCOPrb5y9CT_WF30l3-SYD47SH0sMxcMNq4vO_L0A5e3bz0WnpVPMF5DxRMYdgFjoNTQUmlO2NOg3enqhm0bvhJTCUhfapWySIfyViU0q39QGVPEBatIs1tJAvYsmc8BS1_DJlP0cuO304z4Jf-apmv0rGYKFmqf2N9cMc8HQx-0raI5l-Z03eiAnG1yeSi3oToZQdgtL92Bz4Kqj66k3260tJuj4RaWCCsNgY");'></div>
+<div class="w-6 h-6 rounded-full border-2 border-white dark:border-surface-dark bg-gray-200 bg-cover bg-center" data-alt="User avatar 2" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDUPW7LtBNJOaW0gDbClJd7l58kaQ-hvMmuq0jp5YA4HZaPqEejy3yRMy_V_mr2dUuoQQt_tstBYuAb0v6t2u3PXyGYcAKEJX8eoSeNTSkyzhO2ynwUtycWODuNWEmPw03thRFbMpPzMKQoGPajTUeSmowzJEBoMVwcdvcxdyD1jJZdc53QqiCM-rD4xzZxBDlutn_ViyAjRECix6vz6z0kHXxjWAqhql5UDtAtAIEgjkmGg82_E_BbQs8pyssMN1J2Hsli_d2usZE");'></div>
+<div class="w-6 h-6 rounded-full border-2 border-white dark:border-surface-dark bg-gray-200 bg-cover bg-center" data-alt="User avatar 3" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCRLDze_QsSxoQOMnYKwkJs2OCmy18S-zmKNvfm-nf5YAlsv0nli1AIuCg9FH1ayzVhh7O4v0j4G8O3Hvp2sGoMvDiIqiNma_RZUhOn-aRqRTPMXYKowum5MK3-ioTQ6buG93xt1V1Cm0woLV86bDqFsKUI7dX3NEv0PRifmp0FsB9V_6vZsRlbtjsreDwXUF2UleQ4Fogd_EBWB3NpZcCE0tLPUYlrwG3DtziYSHUX_wdiuASZpSbm2hpmACGDH-ZEGjhFXiUaU-M");'></div>
+</div>
+<span class="text-xs text-gray-400 font-medium">+12 going</span>
+</div>
+</div>
+</div>
+<!-- Event Item 2 -->
+<div class="flex gap-4 p-4 rounded-2xl bg-white dark:bg-surface-dark shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none dark:border dark:border-gray-800">
+<!-- Date Badge -->
+<div class="shrink-0 flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400">
+<span class="text-[10px] font-bold uppercase tracking-wide opacity-80">Jun</span>
+<span class="text-xl font-extrabold leading-none text-[#181711] dark:text-white">29</span>
+</div>
+<div class="flex flex-col flex-1 gap-1">
+<div class="flex justify-between items-start">
+<h3 class="text-base font-bold text-[#181711] dark:text-white leading-tight">Dog Days Sunday</h3>
+<button class="text-gray-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined" style="font-size: 20px;">notifications_none</span>
+</button>
+</div>
+<p class="text-xs font-medium text-primary">Sun • 12:00 PM</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 line-clamp-2 mt-1">
+                                Bring your pup for a free treat and enjoy half-price mimosas.
+                            </p>
+<!-- Thumbnail Image -->
+<div class="mt-3 w-full h-24 rounded-lg bg-cover bg-center" data-alt="Happy dog sitting next to a beer glass on a patio" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBMCaPTRhx7RPEhjC2R849cuGP-mh7ig2yJwV2vcnchhLlxsXpMVhtdkAigu17mFhVLFiHHZ7cMSSqjbY8fMjMg2IlmLYS4sfhALhWfbQFV8ouRGQpoySyeRLXk-csiv7e-z1EN9GSEd-w1Mua83x_dyvqbHInBfxCgOjPk1pkVKRxTefVElLZXkUKQwV3ySkNAcgeWXi5D1DNoj0ezVtRiSlxvhbhHT2tAJcX_nNYbzLnEZJysxAwQPTyCSB9p7abNuOPGwz-y5ys");'></div>
+</div>
+</div>
+<!-- Event Item 3 (Placeholder for scrolling) -->
+<div class="flex gap-4 p-4 rounded-2xl bg-white dark:bg-surface-dark shadow-[0_2px_8px_rgba(0,0,0,0.04)] dark:shadow-none dark:border dark:border-gray-800 opacity-60">
+<!-- Date Badge -->
+<div class="shrink-0 flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400">
+<span class="text-[10px] font-bold uppercase tracking-wide opacity-80">Jul</span>
+<span class="text-xl font-extrabold leading-none text-[#181711] dark:text-white">04</span>
+</div>
+<div class="flex flex-col flex-1 gap-1">
+<h3 class="text-base font-bold text-[#181711] dark:text-white leading-tight">Independence BBQ</h3>
+<p class="text-xs font-medium text-primary">Thu • 2:00 PM</p>
+<p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Backyard BBQ vibes...</p>
+</div>
+</div>
+</div>
+</section>
+<!-- End of list playful state -->
+<div class="py-8 flex flex-col items-center justify-center text-center opacity-70">
+<div class="w-16 h-16 rounded-full bg-primary/20 flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-primary" style="font-size: 32px;">sunny</span>
+</div>
+<p class="text-sm font-medium text-gray-500 dark:text-gray-400">That's all for now.</p>
+<p class="text-xs text-gray-400 dark:text-gray-500">Just good vibes ahead.</p>
+</div>
+</main>
+<!-- Bottom Navigation -->
+<nav class="flex-none fixed bottom-0 w-full max-w-md bg-white dark:bg-surface-dark border-t border-gray-100 dark:border-gray-800 pb-safe pt-2 px-2 z-50 shadow-[0_-5px_20px_-5px_rgba(0,0,0,0.05)]">
+<div class="grid grid-cols-4 h-14">
+<button class="flex flex-col items-center justify-center gap-1 text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">restaurant_menu</span>
+<span class="text-[10px] font-medium">Menu</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 text-primary transition-colors relative">
+<span class="material-symbols-outlined fill-current" style="font-size: 24px; font-variation-settings: 'FILL' 1;">event</span>
+<span class="text-[10px] font-bold">Events</span>
+<span class="absolute top-2 right-6 w-2 h-2 rounded-full bg-red-500 border border-white dark:border-surface-dark"></span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 text-gray-400 hover:text-gray-900 dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined" style="font-size: 24px;">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</button>
+</div>
+<!-- iOS Home Indicator Spacing -->
+<div class="h-5 w-full bg-white dark:bg-surface-dark"></div>
+</nav>
+</div>
+
+
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur border-t border-black/5 dark:border-white/5">
+  <div class="max-w-md mx-auto grid grid-cols-5 text-center text-xs font-medium">
+    <a href="index.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">home</span>
+      Home
+    </a>
+    <a href="menu.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">restaurant_menu</span>
+      Menu
+    </a>
+    <a href="events.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">event</span>
+      Events
+    </a>
+    <a href="gallery.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">photo_library</span>
+      Gallery
+    </a>
+    <a href="about.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">info</span>
+      About
+    </a>
+  </div>
+</nav>
+
+</body></html>

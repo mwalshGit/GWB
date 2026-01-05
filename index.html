@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Good Weather Bar - Homepage</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS with Plugins -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f4d125",
+                        "background-light": "#f8f8f5",
+                        "background-dark": "#221f10",
+                        "text-primary-light": "#181711",
+                        "text-secondary-light": "#8a8360",
+                        "text-primary-dark": "#f5f4f0",
+                        "text-secondary-dark": "#b0aa8e",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"],
+                        "body": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        /* Custom scrollbar hiding for horizontal scroll */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-text-primary-light dark:text-text-primary-dark flex flex-col min-h-screen overflow-x-hidden">
+<!-- Top App Bar -->
+<header class="sticky top-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-gray-100 dark:border-gray-800">
+<div class="flex items-center px-4 py-3 justify-between">
+<div class="flex-1">
+<!-- Logo / Title -->
+<div class="flex items-center gap-2">
+<div class="bg-primary text-background-dark rounded-full p-1.5 flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">sunny</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight">The Good Weather Bar</h1>
+</div>
+</div>
+<div class="flex items-center justify-end">
+<button class="flex items-center justify-center rounded-full p-2 hover:bg-black/5 dark:hover:bg-white/10 transition-colors">
+<span class="material-symbols-outlined text-text-primary-light dark:text-text-primary-dark">notifications</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow w-full max-w-md mx-auto pb-24">
+<!-- Hero Section -->
+<div class="p-4">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-lg group">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Happy people clinking glasses outdoors in the sun" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDn1GYiocezUbLIfJLi1Yaky3_03oe31Q_iLfF8i4wSRzKGJ140BAU3baQ3cCJSMB8Qk6OSRMk1fxlpsHYDnlswRP_YZTOU4e6fWuo_m1N4220556RQurir71DglEAbsPN0b4Ffcowohy9e9mtwd51NJbodDR6v1zSa2SAhlW8i2TO1IRLc3jC6-SQg_B2OnfpKdDVhwQWil6fx8o713bxaHssOAgCN3Ud-ZAXgMrlXq-GI2ft8vTfwOCHrUn2zJEJnE-cEZObVfD4");'>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 w-full p-6 text-white">
+<div class="inline-flex items-center gap-1.5 bg-primary text-black px-2.5 py-1 rounded-full text-xs font-bold mb-2">
+<span class="material-symbols-outlined text-[14px]">local_fire_department</span>
+                        POPULAR NOW
+                    </div>
+<h2 class="text-3xl font-extrabold leading-tight mb-2">Sun's Out, <br/>Taps Open 🍻</h2>
+<p class="text-white/90 font-medium">The best spot for sunny sips and good vibes.</p>
+</div>
+</div>
+</div>
+<!-- Weather Status Widget (ListItem styled) -->
+<div class="px-4 mb-2">
+<div class="flex items-center gap-4 bg-white dark:bg-gray-800/50 border border-gray-100 dark:border-gray-700 rounded-xl p-4 shadow-sm">
+<div class="flex items-center gap-4 flex-1">
+<div class="text-background-dark dark:text-primary flex items-center justify-center rounded-xl bg-primary shrink-0 w-12 h-12 shadow-sm">
+<span class="material-symbols-outlined text-[28px]">wb_sunny</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-none mb-1">75°F &amp; Sunny</p>
+<p class="text-green-600 dark:text-green-400 text-sm font-semibold flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                            Patio Status: Open
+                        </p>
+</div>
+</div>
+<div class="shrink-0 flex flex-col items-end">
+<div class="flex items-center gap-1 text-text-secondary-light dark:text-text-secondary-dark text-xs font-medium mb-1">
+                        CROWD
+                    </div>
+<div class="flex gap-1">
+<span class="material-symbols-outlined text-primary text-[20px] fill-current">person</span>
+<span class="material-symbols-outlined text-primary text-[20px] fill-current">person</span>
+<span class="material-symbols-outlined text-gray-300 dark:text-gray-600 text-[20px]">person</span>
+</div>
+<span class="text-xs text-text-secondary-light dark:text-text-secondary-dark mt-0.5">Moderate</span>
+</div>
+</div>
+</div>
+<!-- Quick Actions Grid -->
+<div class="px-4 py-4">
+<h3 class="text-lg font-bold mb-3 px-1">Start Here</h3>
+<div class="grid grid-cols-2 gap-3">
+<button class="relative flex flex-col gap-3 rounded-2xl bg-white dark:bg-gray-800 p-5 items-start text-left shadow-sm border border-gray-100 dark:border-gray-700 transition-transform active:scale-95 group overflow-hidden">
+<div class="absolute -right-4 -top-4 w-20 h-20 bg-primary/10 rounded-full group-hover:bg-primary/20 transition-colors"></div>
+<div class="bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 p-3 rounded-xl">
+<span class="material-symbols-outlined text-[28px]">restaurant_menu</span>
+</div>
+<div>
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight">Browse Menu</h2>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Food &amp; Drinks</p>
+</div>
+</button>
+<button class="relative flex flex-col gap-3 rounded-2xl bg-white dark:bg-gray-800 p-5 items-start text-left shadow-sm border border-gray-100 dark:border-gray-700 transition-transform active:scale-95 group overflow-hidden">
+<div class="absolute -right-4 -top-4 w-20 h-20 bg-purple-100 dark:bg-purple-900/20 rounded-full group-hover:bg-purple-200/50 transition-colors"></div>
+<div class="bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400 p-3 rounded-xl">
+<span class="material-symbols-outlined text-[28px]">event</span>
+</div>
+<div>
+<h2 class="text-text-primary-light dark:text-text-primary-dark text-lg font-bold leading-tight">Events</h2>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1">Live Music &amp; Fun</p>
+</div>
+</button>
+</div>
+</div>
+<!-- Horizontal Image Scroller - Vibes -->
+<div class="py-4">
+<div class="flex items-center justify-between px-4 mb-3">
+<h3 class="text-lg font-bold">Good Vibes Only</h3>
+<a class="text-sm font-semibold text-primary dark:text-primary hover:underline" href="#">See all</a>
+</div>
+<div class="flex overflow-x-auto gap-3 px-4 pb-4 no-scrollbar snap-x">
+<!-- Card 1 -->
+<div class="snap-center shrink-0 w-60 rounded-xl overflow-hidden relative aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Golden retriever dog sitting on a patio bench" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBfMZGFdL7hxug2HMsVwlqykaaHE6Waj1k1-MdNrgviMRPp55YX3Ofwq-mTK92Mm6yVaa_4BkrwZaCDE8AXOl7AIJpHJZEu3w53vzeWeB3tho5po5tupX09k5DYFxixtK__kOFqa-wPrzBbM06fxamdF6rHKMt0w8wZIbgZbiA25OIT_S-_3NAjQLc-bfUzYBNHp6T6NhzXDomC5NuPurb0BhKU9dpttw4_LXjsselZtabVIjCeSIovbYldXbuwqjgWfnlxTLgIQSk");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 right-3">
+<div class="bg-primary/90 text-black text-[10px] font-bold px-2 py-0.5 rounded-full inline-block mb-1">DOG OF THE MONTH</div>
+<p class="text-white font-bold text-lg">Meet Barnaby 🐶</p>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="snap-center shrink-0 w-48 rounded-xl overflow-hidden relative aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Group of friends laughing with cocktails" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDVukS5J23pl52PbCEQA3RurrsSA14lev7J5s-L-d6r3RROH7I89ZOk_Z1Ck0yPKJWe7bIrlGoiyeCmFu62GN1-ZyVdSZ89mfBHaq3iiDikRXs6CoQKApqTodjhyCPuXiMmG7Zw7MEl06xClARbEL1iTlnzZ8wo-z1h6j96ZQm-JGzUUVUmT7JRoWPuZO0a_xREXCe_FY067sfLvbFoVYfDEaw0TfVrzK24cdWZyGefQTxBOSjFQjPrSzqHxJ4XeFhb9dtH4VGCpnM");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 text-white font-bold">Friday Nights</div>
+</div>
+<!-- Card 3 -->
+<div class="snap-center shrink-0 w-48 rounded-xl overflow-hidden relative aspect-[4/5]">
+<div class="absolute inset-0 bg-cover bg-center" data-alt="Close up of craft beer flight on wooden table" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgxcK9SAu781hzh-S6lLFxZkKYC0IgNeUfqmRMpzH0KKyBasKrZOez31yU8ztM8RX2nRgPZJUNegflpLLdwjIV6eiofvD_PuJsyUJGBwgvStRQgey2RDrNhSFccJ-iJMJib-4cUww90sQBnrdpiFiAt-CflfF2pDPlRKw4GgIN5cn9sxxvDLwyCt1mTEZUkyd-lvCNOLaTUC1jmT6_R5OJHfNURXvRIB5IL2_f9hY2CQjZlMV103aw-BbUQi9mhvcLg0zO-qCcZcM");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-3 left-3 text-white font-bold">New Brews</div>
+</div>
+</div>
+</div>
+<!-- Featured List Item -->
+<div class="px-4 pb-8">
+<h3 class="text-lg font-bold mb-3">Don't Miss Out</h3>
+<div class="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-sm border border-gray-100 dark:border-gray-700 flex gap-4 items-center">
+<div class="w-20 h-20 rounded-lg bg-cover bg-center shrink-0" data-alt="Taco platter on a colorful plate" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCC-HXzt7J4DgT4N7Ec8yH_hXoP8D5nDsOpyxpvIk62ol_hIZWralWy0OOKXGC1Y7V2QXBGPp8HIc4mKV1w1UbJDuZpnARd8jPa0uq6U8E5FJ4VbH80bPIPRTcMVTQLNqgBPb44CrJnOFPZDSq-9tFJflH_4TaVgJ_aZfZhgKMbZcStFsajRxzAsBHTlJ28Ft4_qop0KrYVxmTpefD5xgW78yELCvMgPe1FITuAs1OqK06YFrE4nNxz6uN0NXBr9RSFoglIql6oyUY");'></div>
+<div class="flex-1">
+<div class="flex justify-between items-start">
+<h4 class="font-bold text-base text-text-primary-light dark:text-text-primary-dark">Taco Tuesday</h4>
+<span class="bg-red-100 text-red-600 text-xs font-bold px-2 py-0.5 rounded-full">Today</span>
+</div>
+<p class="text-sm text-text-secondary-light dark:text-text-secondary-dark mt-1 line-clamp-2">Get 3 tacos for the price of 2 all day long. Vegetarian options available!</p>
+</div>
+<button class="shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="h-24"></div> <!-- Spacer for FAB and Nav -->
+</main>
+<!-- Floating Action Button -->
+<div class="fixed bottom-24 right-4 z-40">
+<button class="bg-primary hover:bg-yellow-400 text-black shadow-lg shadow-yellow-500/30 rounded-full px-5 py-4 flex items-center gap-2 font-bold transition-all hover:scale-105 active:scale-95">
+<span class="material-symbols-outlined">table_restaurant</span>
+            Book a Table
+        </button>
+</div>
+<!-- Sticky Bottom Navigation -->
+<nav class="fixed bottom-0 left-0 w-full bg-white dark:bg-background-dark border-t border-gray-200 dark:border-gray-800 pb-safe pt-2 px-6 z-50">
+<div class="flex justify-between items-center max-w-md mx-auto h-16 pb-2">
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-primary">
+<span class="material-symbols-outlined filled font-variation-settings-'FILL'-1">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-text-secondary-light dark:text-gray-400 hover:text-text-primary-light dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined">restaurant</span>
+<span class="text-[10px] font-medium">Menu</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-text-secondary-light dark:text-gray-400 hover:text-text-primary-light dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-[10px] font-medium">Events</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-1 w-16 text-text-secondary-light dark:text-gray-400 hover:text-text-primary-light dark:hover:text-white transition-colors">
+<span class="material-symbols-outlined">pets</span>
+<span class="text-[10px] font-medium">Club</span>
+</button>
+</div>
+</nav>
+<script>
+        // Simple script to handle safe area padding for bottom nav on older browsers if needed, 
+        // though modern CSS 'env(safe-area-inset-bottom)' usually handles this.
+        // Also sets 'filled' icon style for active state
+    </script>
+
+
+<nav class="fixed bottom-0 left-0 right-0 z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur border-t border-black/5 dark:border-white/5">
+  <div class="max-w-md mx-auto grid grid-cols-5 text-center text-xs font-medium">
+    <a href="index.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">home</span>
+      Home
+    </a>
+    <a href="menu.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">restaurant_menu</span>
+      Menu
+    </a>
+    <a href="events.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">event</span>
+      Events
+    </a>
+    <a href="gallery.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">photo_library</span>
+      Gallery
+    </a>
+    <a href="about.html" class="py-3 flex flex-col items-center gap-1">
+      <span class="material-symbols-outlined">info</span>
+      About
+    </a>
+  </div>
+</nav>
+
+</body></html>
